@@ -1,0 +1,22 @@
+{
+  "name": "pahamkilat-backend",
+  "version": "1.0.0",
+  "description": "PahamKilat REST API backend (Express + mysql2)",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "db:setup": "node database/setup.js",
+    "db:seed:variants": "node database/seed_variants.js",
+    "db:sync:concepts": "node database/sync_concepts.js",
+    "db:sync:special": "node database/sync_visual_story.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "mysql2": "^3.12.0"
+  }
+}
